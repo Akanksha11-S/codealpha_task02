@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quantum Calculator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="background-grid"></div>
+    <div class="ambient-light"></div>
+
+    <div class="container">
+      <div class="calculator">
+        <!-- Display Section -->
+        <div class="display-section">
+          <div class="display-header">
+            <div class="logo">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <circle cx="12" cy="12" r="10" />
+                <path d="M8 12h8M12 8v8" />
+              </svg>
+              <span>QUANTUM</span>
+            </div>
+            <div class="status-indicator">
+              <span class="status-dot"></span>
+              <span class="status-text">READY</span>
+            </div>
+          </div>
+
+          <div class="display-container">
+            <div class="expression" id="expression"></div>
+            <div class="display" id="display">0</div>
+          </div>
+
+          <div class="display-footer">
+            <div class="memory-indicator" id="memoryIndicator">M: 0</div>
+            <div class="mode-indicator">STD</div>
+          </div>
+        </div>
+
+        <!-- Buttons Section -->
+        <div class="buttons-section">
+          <!-- Row 1: Memory and Special Functions -->
+          <button class="btn btn-function" data-action="memory-clear">
+            MC
+          </button>
+          <button class="btn btn-function" data-action="memory-recall">
+            MR
+          </button>
+          <button class="btn btn-function" data-action="memory-add">M+</button>
+          <button class="btn btn-function" data-action="memory-subtract">
+            M-
+          </button>
+
+          <!-- Row 2: Clear and Operations -->
+          <button class="btn btn-clear" data-action="clear-all">AC</button>
+          <button class="btn btn-clear" data-action="clear-entry">CE</button>
+          <button class="btn btn-operator" data-action="percentage">%</button>
+          <button class="btn btn-operator" data-action="divide">÷</button>
+
+          <!-- Row 3: Numbers 7-9 and Multiply -->
+          <button class="btn btn-number" data-value="7">7</button>
+          <button class="btn btn-number" data-value="8">8</button>
+          <button class="btn btn-number" data-value="9">9</button>
+          <button class="btn btn-operator" data-action="multiply">×</button>
+
+          <!-- Row 4: Numbers 4-6 and Subtract -->
+          <button class="btn btn-number" data-value="4">4</button>
+          <button class="btn btn-number" data-value="5">5</button>
+          <button class="btn btn-number" data-value="6">6</button>
+          <button class="btn btn-operator" data-action="subtract">−</button>
+
+          <!-- Row 5: Numbers 1-3 and Add -->
+          <button class="btn btn-number" data-value="1">1</button>
+          <button class="btn btn-number" data-value="2">2</button>
+          <button class="btn btn-number" data-value="3">3</button>
+          <button class="btn btn-operator" data-action="add">+</button>
+
+          <!-- Row 6: Zero, Decimal, Delete and Equals -->
+          <button class="btn btn-number btn-zero" data-value="0">0</button>
+          <button class="btn btn-number" data-action="decimal">.</button>
+          <button class="btn btn-function" data-action="backspace">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path d="M21 4H8l-7 8 7 8h13a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2z" />
+              <line x1="18" y1="9" x2="12" y2="15" />
+              <line x1="12" y1="9" x2="18" y2="15" />
+            </svg>
+          </button>
+          <button class="btn btn-equals" data-action="equals">=</button>
+        </div>
+
+        <!-- Footer -->
+        <div class="calculator-footer">
+          <div class="keyboard-hint">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <rect x="2" y="4" width="20" height="16" rx="2" />
+              <path
+                d="M6 8h.01M10 8h.01M14 8h.01M18 8h.01M8 12h.01M12 12h.01M16 12h.01M7 16h10"
+              />
+            </svg>
+            <span>Keyboard Supported</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
